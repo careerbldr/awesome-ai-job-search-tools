@@ -104,6 +104,7 @@ Build one honest master resume, then tailor it per role. Tailoring means using t
 - [Careerflow](https://www.careerflow.ai) - Resume builder, LinkedIn optimizer, job tracker and Chrome extension in one account. Freemium.
 - [WonsultingAI](https://www.wonsulting.com/wonsultingai) - Resume builder, cold email drafts and a job tracker from the Wonsulting career coaching company. Freemium, Premium $19.99 a month.
 - [Overleaf CV templates](https://www.overleaf.com/gallery/tagged/cv) - Gallery of LaTeX CV templates you can edit in the browser. Free for one-person editing.
+- [CareerBldr](https://careerbldr.com) - Tailors your resume to a specific job post, checks ATS fit and writes a matching cover letter. Paid, from $9 a month with a 3-day free trial. Focused only on resumes and cover letters, with no job board or auto-apply.
 
 ## ATS and keyword checkers
 
